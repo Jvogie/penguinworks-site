@@ -3,108 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>PenguinWorks — Independent Mobile App Studio</title>
-  <meta name="description" content="PenguinWorks is an independent mobile app studio building small, thoughtful apps for iOS and Android.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+  <title>PenguinWorks</title>
+  <meta name="description" content="PenguinWorks is an independent mobile app studio.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain" aria-hidden="true"></div>
-
-  <nav class="topnav">
-    <a class="mark" href="/">
-      <span class="mark-dot" aria-hidden="true"></span>
-      <span>PenguinWorks</span>
-    </a>
-    <div class="nav-meta">
-      <span>Est. 2026</span>
-      <span class="sep">/</span>
-      <span>USA</span>
-    </div>
-  </nav>
-
   <main>
-    <section class="hero">
-      <p class="eyebrow">01 &nbsp;—&nbsp; An independent mobile app studio</p>
-      <h1>
-        <span class="line">Small,</span>
-        <span class="line italic">thoughtful</span>
-        <span class="line">apps for</span>
-        <span class="line italic">curious</span>
-        <span class="line">people.</span>
-      </h1>
-      <div class="hero-meta">
-        <div>
-          <span class="label">Founded</span>
-          <span class="value">2026</span>
-        </div>
-        <div>
-          <span class="label">Based</span>
-          <span class="value">United States</span>
-        </div>
-        <div>
-          <span class="label">Status</span>
-          <span class="value"><span class="dot"></span> Open for work</span>
-        </div>
-      </div>
+    <h1>PenguinWorks</h1>
+    <p class="tagline">Independent mobile app studio.</p>
+
+    <section>
+      <h2>About</h2>
+      <p>PenguinWorks builds original mobile apps for iOS and Android.</p>
     </section>
 
-    <section class="about">
-      <p class="eyebrow">02 &nbsp;—&nbsp; Studio</p>
-      <div class="about-grid">
-        <p class="lede">
-          PenguinWorks is an independent studio building original mobile apps for iOS and Android.
-        </p>
-        <div class="about-body">
-          <p>
-            We work on a small number of apps at a time, release them when they
-            are ready, and stand behind them long after launch.
-          </p>
-        </div>
-      </div>
+    <section>
+      <h2>Apps</h2>
+      <p><strong>Chalk Picks</strong>. A sports prediction game where you compete head to head against other players. Coming soon to the App Store and Google Play.</p>
     </section>
 
-    <section class="work">
-      <p class="eyebrow">03 &nbsp;—&nbsp; Work</p>
-      <article class="project">
-        <div class="project-meta">
-          <span class="label">№ 01</span>
-          <span class="label">Sports / Prediction</span>
-        </div>
-        <div class="project-body">
-          <h2>Chalk Picks</h2>
-          <p>
-            A sports prediction game where you go head to head against friends,
-            rivals, and complete strangers. Lock in your picks, climb the
-            leaderboards, and find out whose calls actually hold up over a full
-            season. Coming soon to the App Store and Google Play.
-          </p>
-        </div>
-        <div class="project-status">
-          <span class="dot"></span>
-          <span>In development</span>
-        </div>
-      </article>
+    <section>
+      <h2>Contact</h2>
+      <p><a href="mailto:contact@penguinworks.io">contact@penguinworks.io</a></p>
     </section>
 
-    <section class="contact">
-      <p class="eyebrow">04 &nbsp;—&nbsp; Contact</p>
-      <h2>Say <span class="italic">hello</span>.</h2>
-      <p>For business, press, or support inquiries — reach out anytime.</p>
-      <a class="email" href="mailto:contact@penguinworks.io">
-        contact@penguinworks.io
-        <span class="arrow" aria-hidden="true">↗</span>
-      </a>
-    </section>
+    <footer>
+      <p>&copy; <span id="year"></span> PenguinWorks &middot; Based in the USA</p>
+    </footer>
   </main>
-
-  <footer>
-    <div>© <span id="year"></span> PenguinWorks</div>
-    <div>Based in the USA</div>
-    <div>v 1.0</div>
-  </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
