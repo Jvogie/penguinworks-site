@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PenguinWorks — Independent Mobile App Studio</title>
+  <meta name="description" content="PenguinWorks is an independent mobile app studio building thoughtful, well-crafted apps for iOS and Android.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo">PenguinWorks</div>
+      <p class="tagline">Independent mobile app studio.</p>
+    </header>
+
+    <section class="about">
+      <h2>About</h2>
+      <p>
+        PenguinWorks is an independent studio building mobile apps for iOS and
+        Android. We focus on small, thoughtful products with a strong point of
+        view — the kind of apps we want to use ourselves.
+      </p>
+    </section>
+
+    <section class="apps">
+      <h2>Apps</h2>
+      <ul class="app-list">
+        <li>
+          <h3>Chalk Picks</h3>
+          <p>A fantasy sports companion for serious players. Coming soon to the App Store and Google Play.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>
+        For business, press, or support inquiries:<br>
+        <a href="mailto:contact@penguinworks.io">contact@penguinworks.io</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> PenguinWorks. All rights reserved.</p>
+      <p>Based in the USA.</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
